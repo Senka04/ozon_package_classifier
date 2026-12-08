@@ -1,9 +1,9 @@
 __pycache__/
 *.py[cod]
 .venv/
+.torch_cache/
 data/raw/*
 !data/raw/.gitkeep
-models/*
 !models/.gitkeep
 *.pt
 .ipynb_checkpoints/
